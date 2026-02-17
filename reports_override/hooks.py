@@ -9,6 +9,7 @@ app_license = "mit"
 # ------------------
 
 # required_apps = []
+app_include_js = "/assets/reports_override/js/erpnext/accounts_report/profit_and_loss_statement.js?9.11.0"
 
 # Each item in the list will be shown as an app in the apps page
 # add_to_apps_screen = [

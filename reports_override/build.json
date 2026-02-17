@@ -1,0 +1,5 @@
+{  
+    "js/reports_override.min.js": [  
+        "public/js/erpnext/accounts_report/profit_and_loss_statement/profit_and_loss_statement.js"  
+    ]  
+}
